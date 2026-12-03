@@ -27,3 +27,8 @@ Repositório: `andymodels/suno-oldplay-release`
 
 ### 30/11/2026
 - Initial commit
+
+## 03/12/2026 — Arquivo único de instruções e regras de contas (Claude)
+- `AGENTS.md` virou a fonte única de instruções; `CLAUDE.md` agora só aponta para ele (`@AGENTS.md`). O conteúdo dos dois foi unido, sem apagar o que era útil.
+- Tabela "CONTAS DESTE PROJETO" no topo do `AGENTS.md`: conta do GitHub (`andymodels`), autor dos commits, hospedagem ([João confirmar], conta/equipe a confirmar) e a regra de conferir tudo antes de commit, push, merge ou deploy.
+- Sem alteração de código.
